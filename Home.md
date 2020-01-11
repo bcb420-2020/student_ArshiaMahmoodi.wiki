@@ -1,7 +1,7 @@
 ##  Table of Contents
-* My Info
-* Journal Entries
-* Insights
+* [My Info](#my-info)
+* [Journal Entries](#journal-entries)
+* [Insights](#insights)
 
 ##  My Info
 * ****Name:**** Arshia Mahmoodi
