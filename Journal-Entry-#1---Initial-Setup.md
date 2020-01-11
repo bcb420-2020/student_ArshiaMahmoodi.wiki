@@ -26,6 +26,7 @@ to my wiki
 * Starting a Container
     * Used the rocker image from https://github.com/rocker-org/rocker
     * Started a container with ```docker run --rm -ti rocker/r-base```
+    * Also tested with the image from bioconductor and created a test conductor using '''docker create --name test -p 80:80 bioconductor/release_core2:R3.6.0_Bioc3.9'''
 
 ## Conclusion and Outlook
 * Completed Wiki setup and First Journal entry
