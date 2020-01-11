@@ -23,7 +23,7 @@ to my wiki
 * Download and Installation
      * Docker Desktop is not supported on my machine (Windows 10 Home) as it requires Windows 10 Pro. Try to resolve this by using Docker ToolBox, a workaround for legacy versions.
 
-*Starting a Container
+* Starting a Container
     * Used the rocker image from https://github.com/rocker-org/rocker
     * Started a container with ```docker run --rm -ti rocker/r-base```
 
