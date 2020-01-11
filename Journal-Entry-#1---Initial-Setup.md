@@ -28,4 +28,6 @@ to my wiki
     * Started a container with ```docker run --rm -ti rocker/r-base```
 
 ## Conclusion and Outlook
-* 
+* Completed Wiki setup and First Journal entry
+* Installed and set up Docker with a workaround, but may need to look into updating Windows for Docker Desktop
+* Worked with a couple basic commands in Docker environment, still need to learn most of the basics
