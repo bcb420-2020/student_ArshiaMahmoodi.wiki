@@ -1,7 +1,7 @@
 ## Table of Contents
 * [Objective](#objective)
-* [Progress](#progress)
-* [Conclusion and Outlook](#conclusion)
+* [Progress](#process)
+* [Conclusion and Outlook](#conclusion-and-outlook)
 
 
 ## Objective
