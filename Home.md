@@ -1,13 +1,13 @@
-# Table of Contents
+##  Table of Contents
 * My Info
 * Journal Entries
 * Insights
 
-# My Info
+##  My Info
 * ****Name:**** Arshia Mahmoodi
 * **GitHub Handle:** ArshiaMahmoodi
 * **Link to Course Repo:** [My Repo](https://github.com/bcb420-2020/student_ArshiaMahmoodi)
 
-# Journal Entries
+##  Journal Entries
 
-# Insights
+##  Insights
