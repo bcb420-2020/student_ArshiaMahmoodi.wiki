@@ -14,11 +14,11 @@ Time estimated: 2 h; taken 2 h; date started: 2020-01-10; date completed: 2020-0
     * Create a new image and container from the BCB420 Dockerfile
 ## Process
 ### Setup my student wiki page
-* Submitted an issue to the repo. Cloned my respective repository to my machine and updated the README.md to contain a link
+    * Submitted an issue to the repo. Cloned my respective repository to my machine and updated the README.md to contain a link
 to my wiki
-* Added my basic information to the wiki page, as well as links to my journal
-
-* 
+    * Added my basic information to the wiki page, as well as links to my journal
+### Start first Journal 
+   * This Journal
 
 ## Conclusion and Outlook
 * 
