@@ -19,6 +19,9 @@ to my wiki
 * Added my basic information to the wiki page, as well as links to my journal
 ### Start first Journal 
 * Following the layout from the [ExampleStudent Journal](https://github.com/bcb420-2020/ExampleStudent/wiki/ExampleStudent_SampleJournalEntry) I set up this initial Journal entry.
+### Working with Docker
+* Download and Installation
+     * Docker Desktop is not supported on my machine (Windows 10 Home) as it requires Windows 10 Pro. Try to resolve this by using Docker ToolBox, a workaround for legacy versions.
 
 ## Conclusion and Outlook
 * 
