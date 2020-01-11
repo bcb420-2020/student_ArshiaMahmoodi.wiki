@@ -1,1 +1,5 @@
-# Journal Entry #1
+## Objective
+
+## Process
+
+## Conclusion
