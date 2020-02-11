@@ -17,5 +17,8 @@ All the data can be viewed at http://www.chr7.org/tables.php . It can also be di
 
 **5. How is the data formatted and released? Does it exist in some sort of standard file format?**
 
+The downloadable data is available is in FASTA format.
 
 **6. What identifiers are associated with these annotations?**
+
+You can search through the data using sequence name, gene names, locus or any relevant landmark.
