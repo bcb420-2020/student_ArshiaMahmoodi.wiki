@@ -10,7 +10,7 @@
 
 ##  Journal Entries
 * [Journal Entry #1 - Initial Setup](https://github.com/bcb420-2020/student_ArshiaMahmoodi/wiki/Journal-Entry-%231---Initial-Setup)
-* [HomeWork Assignment - Annotation Database](https://github.com/bcb420-2020/student_ArshiaMahmoodi/wiki/The-Chromosome-7-Annotation-Project----Homework-Assignment)
+* [Homework Assignment - Annotation Database](https://github.com/bcb420-2020/student_ArshiaMahmoodi/wiki/The-Chromosome-7-Annotation-Project----Homework-Assignment)
 
 
 
