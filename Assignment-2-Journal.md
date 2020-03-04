@@ -5,7 +5,7 @@
     * [Conclusion and Outlook](#conclusion-and-outlook)
 
 ## Initial Setup
-Time estimated: 2 h; taken 2 h; date started: 2020-01-10; date completed: 2020-01-10
+Time estimated: 12 h; taken 12 h; date started: 2020-03-02; date completed: 2020-03-03
 ## Objective
 
 * Differential Gene Expression
