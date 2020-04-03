@@ -30,5 +30,4 @@ Time estimated: 12 h; taken 12 h; date started: 2020-04-02; date completed: 2020
 
 ## Conclusion and Outlook
 * Completion of assignment 3 and the journal entry
-* Conducted gene expression analysis on my previously prepared data set from assignment 1 and 2 
 * Overall worked with R further to conduct non-thresholded gene analysis and interpret the data
